@@ -1,0 +1,1197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HUMORA | Beauty & Glow Studio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --pink: #b9787e;
+    --dark: #392d2b;
+    --cream: #fbf6f0;
+    --gold: #c5a36b;
+    --muted: #897b76;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+}
+
+button, input, select {
+    font-family: inherit;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* NAVBAR */
+
+nav {
+    min-height: 85px;
+    padding: 15px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fffaf5;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #eee3d9;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    letter-spacing: 2px;
+    color: var(--dark);
+}
+
+.logo span {
+    color: var(--pink);
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+}
+
+.nav-links a {
+    font-size: 12px;
+    color: #665752;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--pink);
+}
+
+.nav-btn {
+    padding: 13px 24px;
+    border: none;
+    background: var(--pink);
+    color: white;
+    letter-spacing: 1px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.menu {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* QR CODE */
+
+.qr-section {
+    background: #fffaf5;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    border-bottom: 1px solid #eee3d9;
+}
+
+.qr-section h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+
+.qr-section p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+.qr-box {
+    background: white;
+    padding: 10px;
+    border: 1px solid #eadbd0;
+    text-align: center;
+}
+
+#qrcode {
+    width: 110px;
+    height: 110px;
+}
+
+#qrcode img,
+#qrcode canvas {
+    width: 110px !important;
+    height: 110px !important;
+}
+
+.qr-box span {
+    display: block;
+    font-size: 9px;
+    margin-top: 6px;
+    letter-spacing: 1px;
+    color: var(--pink);
+    font-weight: 700;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 650px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 75px 8%;
+    gap: 55px;
+}
+
+.hero-content small {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px,6vw,78px);
+    line-height: 1.15;
+    font-weight: 500;
+    margin: 25px 0;
+}
+
+.hero h1 em {
+    color: var(--pink);
+}
+
+.hero p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 2;
+    max-width: 430px;
+}
+
+.hero-buttons {
+    margin-top: 35px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.primary {
+    background: var(--pink);
+    color: white;
+    border: none;
+    padding: 16px 28px;
+    cursor: pointer;
+    letter-spacing: 1px;
+    font-size: 11px;
+    transition: .3s;
+}
+
+.primary:hover {
+    background: var(--dark);
+    transform: translateY(-3px);
+}
+
+.secondary {
+    font-size: 12px;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 5px;
+}
+
+.hero-image {
+    height: 490px;
+    position: relative;
+}
+
+.hero-image img {
+    height: 100%;
+    border-radius: 180px 180px 0 0;
+}
+
+.image-label {
+    position: absolute;
+    bottom: 25px;
+    left: -35px;
+    background: white;
+    padding: 20px 25px;
+    box-shadow: 0 10px 30px #00000012;
+}
+
+.image-label h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+}
+
+.image-label p {
+    font-size: 10px;
+    color: var(--muted);
+    margin-top: 5px;
+}
+
+/* COMMON */
+
+section {
+    padding: 95px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title small {
+    color: var(--gold);
+    letter-spacing: 3px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.section-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px,4vw,48px);
+    font-weight: 500;
+    margin: 15px 0;
+}
+
+.section-title p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+/* ABOUT */
+
+.about {
+    background: #f1e5df;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.about-image {
+    height: 420px;
+}
+
+.about-image img {
+    height: 100%;
+}
+
+.about-content small {
+    color: var(--pink);
+    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.about-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    line-height: 1.3;
+    margin: 20px 0;
+}
+
+.about-content h2 em {
+    color: var(--pink);
+}
+
+.about-content p {
+    font-size: 13px;
+    line-height: 2;
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+
+.signature {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: var(--pink);
+    font-size: 24px;
+    margin-top: 25px;
+}
+
+/* SERVICES */
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+    padding-bottom: 25px;
+    transition: .4s;
+    border: 1px solid #eee5df;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px #76584a17;
+}
+
+.service-card img {
+    height: 230px;
+}
+
+.service-info {
+    padding: 22px;
+}
+
+.service-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.service-info p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.price {
+    color: var(--pink);
+    font-weight: 700;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+/* OFFER */
+
+.offer {
+    background: #483532;
+    color: white;
+    text-align: center;
+    padding: 85px 8%;
+}
+
+.offer small {
+    color: #e2c99d;
+    letter-spacing: 4px;
+    font-size: 11px;
+}
+
+.offer h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px,5vw,55px);
+    margin: 20px 0;
+}
+
+.offer p {
+    color: #dfcfca;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.offer strong {
+    color: #e2c99d;
+}
+
+.offer .primary {
+    margin-top: 25px;
+    background: #c69c76;
+}
+
+/* GALLERY */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 18px;
+}
+
+.gallery-grid img {
+    height: 300px;
+    transition: .4s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.025);
+}
+
+/* REVIEWS */
+
+.testimonials {
+    background: #f1e5df;
+}
+
+.review-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.review {
+    background: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.stars {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 17px;
+}
+
+.review p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+    margin: 20px 0;
+}
+
+.review h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+}
+
+/* BOOKING */
+
+.booking {
+    background: white;
+}
+
+.booking-container {
+    max-width: 750px;
+    margin: auto;
+    background: var(--cream);
+    padding: 45px;
+    border: 1px solid #eee2d9;
+}
+
+.booking-container h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group.full {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #e5d9d0;
+    outline: none;
+    background: white;
+    font-size: 13px;
+    color: var(--dark);
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: var(--pink);
+}
+
+.booking button {
+    width: 100%;
+    margin-top: 25px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: #483532;
+    color: white;
+    text-align: center;
+}
+
+.contact h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px,5vw,58px);
+    font-weight: 500;
+    margin: 20px 0;
+}
+
+.contact h2 em {
+    color: #e2c99d;
+}
+
+.contact p {
+    color: #dfcfca;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.contact-details {
+    margin-top: 30px;
+    line-height: 2.5;
+    font-size: 13px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #2c211f;
+    padding: 30px 8%;
+    color: #d5c4be;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    font-size: 11px;
+}
+
+footer .logo {
+    color: white;
+}
+
+/* ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: .8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: var(--pink);
+    color: white;
+    border: none;
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+    cursor: pointer;
+    display: none;
+    z-index: 90;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:850px) {
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero p {
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-image {
+        max-width: 500px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .service-grid,
+    .review-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:600px) {
+    nav {
+        padding: 15px 6%;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    .nav-btn {
+        display: none;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #fffaf5;
+        padding: 25px;
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .qr-section {
+        padding: 18px 5%;
+        gap: 15px;
+    }
+
+    .qr-section h3 {
+        font-size: 17px;
+    }
+
+    #qrcode,
+    #qrcode img,
+    #qrcode canvas {
+        width: 90px !important;
+        height: 90px !important;
+    }
+
+    section {
+        padding: 70px 6%;
+    }
+
+    .hero {
+        padding: 70px 6%;
+    }
+
+    .hero-image {
+        height: 350px;
+    }
+
+    .image-label {
+        left: -5px;
+    }
+
+    .service-grid,
+    .review-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image {
+        height: 300px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-container {
+        padding: 25px 18px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <a href="#home" class="logo">HUMORA<span>.</span></a>
+
+    <button class="menu" id="menu">☰</button>
+
+    <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#booking">Appointment</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <a href="#booking">
+        <button class="nav-btn">BOOK NOW ↗</button>
+    </a>
+</nav>
+
+<!-- QR CODE -->
+
+<div class="qr-section">
+    <div>
+        <h3>Visit Our Humora</h3>
+        <p>Scan this QR code to open our website.</p>
+    </div>
+
+    <div class="qr-box">
+        <div id="qrcode"></div>
+        <span>SCAN ME</span>
+    </div>
+</div>
+
+<!-- HERO -->
+
+<header class="hero" id="home">
+
+    <div class="hero-content">
+
+        <small>WELCOME TO Humora</small>
+
+        <h1>
+            Beauty is an<br>
+            art. Let us make<br>
+            you <em>glow.</em>
+        </h1>
+
+        <p>
+            Discover a world of beauty, relaxation and
+            self-care. Experience personalized beauty
+            treatments designed to bring out your
+            natural glow.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#booking">
+                <button class="primary">BOOK AN APPOINTMENT ↗</button>
+            </a>
+
+            <a href="#services" class="secondary">Explore Services</a>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=900" alt="Elegant beauty salon">
+
+        <div class="image-label">
+            <h3>Your Beauty, Our Passion</h3>
+            <p>RELAX • REFRESH • REDEFINE</p>
+        </div>
+    </div>
+
+</header>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <div class="about-image reveal">
+        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=900" alt="Beauty and skincare">
+    </div>
+
+    <div class="about-content reveal">
+
+        <small>OUR STORY</small>
+
+        <h2>
+            A little care for you,
+            a <em>beautiful difference.</em>
+        </h2>
+
+        <p>
+            At BEAUTY PARLOUR, we believe beauty is more than
+            appearance. It is confidence, self-love and
+            feeling wonderful in your own skin.
+        </p>
+
+        <p>
+            Our beauty studio offers a relaxing space
+            where every guest receives personal attention
+            and a beautiful experience.
+        </p>
+
+        <div class="signature">With love, BEAUTY PARLOUR.</div>
+
+    </div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+
+    <div class="section-title reveal">
+        <small>OUR EXPERTISE</small>
+        <h2>Beauty Services</h2>
+        <p>Everything you need to look and feel your best.</p>
+    </div>
+
+    <div class="service-grid">
+
+        <div class="service-card reveal">
+            <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=700" alt="Hair styling">
+            <div class="service-info">
+                <h3>Hair Styling</h3>
+                <p>Beautiful haircuts, styling and hair care treatments.</p>
+                <div class="price">Starting from ₹499</div>
+            </div>
+        </div>
+
+        <div class="service-card reveal">
+            <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=700" alt="Facial">
+            <div class="service-info">
+                <h3>Facial & Skincare</h3>
+                <p>Refreshing skincare treatments for a healthy glow.</p>
+                <div class="price">Starting from ₹799</div>
+            </div>
+        </div>
+
+        <div class="service-card reveal">
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700" alt="Makeup">
+            <div class="service-info">
+                <h3>Party Makeup</h3>
+                <p>Elegant makeup looks for your special occasions.</p>
+                <div class="price">Starting from ₹999</div>
+            </div>
+        </div>
+
+        <div class="service-card reveal">
+            <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=700" alt="Nail art">
+            <div class="service-info">
+                <h3>Nail Art</h3>
+                <p>Creative nail designs and beautiful nail care.</p>
+                <div class="price">Starting from ₹399</div>
+            </div>
+        </div>
+
+        <div class="service-card reveal">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=700" alt="Spa">
+            <div class="service-info">
+                <h3>Spa & Relaxation</h3>
+                <p>Relaxing experiences to refresh your mind and body.</p>
+                <div class="price">Starting from ₹899</div>
+            </div>
+        </div>
+
+        <div class="service-card reveal">
+            <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=700" alt="Bridal beauty">
+            <div class="service-info">
+                <h3>Bridal Beauty</h3>
+                <p>Special beauty packages for your unforgettable day.</p>
+                <div class="price">Starting from ₹4,999</div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- OFFER -->
+
+<section class="offer">
+    <small>LIMITED TIME OFFER</small>
+
+    <h2>A Little More Love for Your Beauty.</h2>
+
+    <p>
+        Enjoy <strong>20% OFF</strong> on selected
+        beauty packages for your first visit.
+    </p>
+
+    <a href="#booking">
+        <button class="primary">CLAIM YOUR OFFER ↗</button>
+    </a>
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery">
+
+    <div class="section-title reveal">
+        <small>OUR BEAUTY WORLD</small>
+        <h2>Our Gallery</h2>
+        <p>A glimpse into beauty, elegance and self-care.</p>
+    </div>
+
+    <div class="gallery-grid reveal">
+
+        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600" alt="Beauty portrait">
+        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600" alt="Makeup beauty">
+        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600" alt="Salon interior">
+        <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=600" alt="Hair beauty">
+        <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=600" alt="Skincare">
+        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600" alt="Nail art">
+
+    </div>
+
+</section>
+
+<!-- REVIEWS -->
+
+<section class="testimonials">
+
+    <div class="section-title reveal">
+        <small>LOVE NOTES</small>
+        <h2>What Our Guests Say</h2>
+        <p>Sample customer testimonials for this demo website.</p>
+    </div>
+
+    <div class="review-grid">
+
+        <div class="review reveal">
+            <div class="stars">★★★★★</div>
+            <p>"Such a beautiful experience! The atmosphere was relaxing and the service was wonderful."</p>
+            <h4>Priya</h4>
+        </div>
+
+        <div class="review reveal">
+            <div class="stars">★★★★★</div>
+            <p>"I absolutely loved my makeover. The team was friendly and paid attention to every detail."</p>
+            <h4>Divya</h4>
+        </div>
+
+        <div class="review reveal">
+            <div class="stars">★★★★★</div>
+            <p>"A lovely place for self-care. I felt refreshed and happy after my visit."</p>
+            <h4>Meena</h4>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- APPOINTMENT -->
+
+<section class="booking" id="booking">
+
+    <div class="section-title reveal">
+        <small>YOUR BEAUTY JOURNEY STARTS HERE</small>
+        <h2>Book an Appointment</h2>
+        <p>Choose your favourite service and reserve your visit.</p>
+    </div>
+
+    <div class="booking-container reveal">
+
+        <h3>Reserve Your Beauty Session</h3>
+
+        <form id="bookingForm">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>YOUR NAME</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>PHONE NUMBER</label>
+                    <input type="tel" id="phone" placeholder="10-digit mobile number" pattern="[6-9][0-9]{9}" required>
+                </div>
+
+                <div class="form-group">
+                    <label>SELECT SERVICE</label>
+                    <select id="service" required>
+                        <option value="">Choose a service</option>
+                        <option>Hair Styling</option>
+                        <option>Facial & Skincare</option>
+                            <option>Party Makeup</option>
+      <option>Nail Art</option>
+      <option>Spa & Relaxation</option>
+      <option>Bridal Beauty</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label>PREFERRED DATE</label>
+    <input type="date" id="date" required>
+  </div>
+
+  <div class="form-group full">
+    <label>PREFERRED TIME</label>
+    <select id="time" required>
+      <option value="">Choose a time</option>
+      <option>10:00 AM</option>
+      <option>11:00 AM</option>
+      <option>12:00 PM</option>
+      <option>02:00 PM</option>
+      <option>03:00 PM</option>
+      <option>04:00 PM</option>
+      <option>05:00 PM</option>
+    </select>
+  </div>
+
+  <button type="submit" class="primary">
+    CONFIRM APPOINTMENT ↗
+  </button>
+</form>
+</div>
+</section>
+
+<!-- CONTACT --><section class="contact" id="contact">
+  <small style="color:#e2c99d;letter-spacing:3px;">GET IN TOUCH</small>
+  <h2>We'd Love to <em>Meet You.</em></h2>
+
+  <p>
+    Your beauty journey begins with a little conversation.
+    Contact us to know more about our services.
+  </p>
+
+  <div class="contact-details">
+    <p>📍 Address: T nagar ch3nnai</p>
+    <p>📞 Phone:8248743642</p>
+    <p>✉ Email: humora@email.com</p>
+    <p>🕒 Working Hours: 10:00 AM - 6:00 PM</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <a href="#home" class="logo">BEAUTY PARLOUR<span>.</span></a>
+  <p>© 2026 BEAUTY PARLOUR. All Rights Reserved.</p>
+  <p>Designed with ♡ for beauty.</p>
+</footer>
+
+<button class="top" id="topBtn">↑</button>
+
+<script>
+  /* MOBILE MENU */
+  const menu = document.getElementById("menu");
+  const navLinks = document.getElementById("navLinks");
+
+  menu.addEventListener("click", function() {
+    navLinks.classList.toggle("show");
+  });
+
+  document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", function() {
+      navLinks.classList.remove("show");
+    });
+  });
+
+  /* QR CODE */
+  const qrContainer = document.getElementById("qrcode");
+
+  if (window.location.protocol === "file:") {
+    qrContainer.innerHTML =
+      "<p style='font-size:10px;width:110px;color:#897b76'>Publish website online to generate a shareable QR code.</p>";
+  } else if (typeof QRCode !== "undefined") {
+    new QRCode(qrContainer, {
+      text: window.location.href.split("#")[0],
+      width: 110,
+      height: 110,
+      colorDark: "#392d2b",
+      colorLight: "#ffffff",
+      correctLevel: QRCode.CorrectLevel.H
+    });
+    } else {
+    qrContainer.innerHTML = "<p>QR library unavailable</p>";
+  }
+
+  /* MINIMUM DATE */
+  const dateInput = document.getElementById("date");
+
+  const today = new Date();
+
+  const localDate = new Date(
+    today.getTime() - today.getTimezoneOffset() * 60000
+  ).toISOString().split("T")[0];
+
+  dateInput.min = localDate;
+
+  /* BOOKING FORM - DEMO */
+  document.getElementById("bookingForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const phone = document.getElementById("phone").value;
+    const service = document.getElementById("service").value;
+    const date = document.getElementById("date").value;
+    const time = document.getElementById("time").value;
+
+    if (!/^[6-9][0-9]{9}$/.test(phone)) {
+      alert("Please enter a valid 10-digit mobile number.");
+      return;
+    }
+
+        alert(
+      "Thank you, " + name + "!\n\n" +
+      "Your appointment request:\n" +
+      "Service: " + service + "\n" +
+      "Date: " + date + "\n" +
+      "Time: " + time + "\n\n" +
+      "This is a demo booking. No appointment has been sent or confirmed."
+    );
+
+    this.reset();
+    dateInput.min = localDate;
+  });
+
+  /* SCROLL ANIMATION */
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+  });
+
+  /* BACK TO TOP */
+  const topBtn = document.getElementById("topBtn");
+
+  window.addEventListener("scroll", function() {
+    topBtn.style.display =
+      window.scrollY > 400 ? "block" : "none";
+  });
+topBtn.addEventListener("click", function() {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+</script>
+
+</body>
+</html>
+
+
+
+
+
+         u
